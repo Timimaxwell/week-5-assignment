@@ -22,6 +22,6 @@
       "@/*": ["./*"]
     }
   },
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", "lib/utils.js", "hooks/use-mobile.js", "hooks/use-toast.ts", "app/layout.tsx"],
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", "lib/utils.js", "hooks/use-mobile.js", "hooks/use-toast.js", "app/layout.tsx", "components/theme-provider.jsx"],
   "exclude": ["node_modules"]
 }
